@@ -1,0 +1,2 @@
+include("${CMAKE_CURRENT_LIST_DIR}/PascalSupport.cmake")
+pascal_support_test(Pascal)
